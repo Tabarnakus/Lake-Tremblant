@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Si vous utilisez ce travail, citez-le comme suit."
+title: "Lac Tremblant : éperlan arc-en-ciel et touladi — design et modélisation (travail en cours)"
+type: software
+version: "0.1.0"
+date-released: "2026-12-05"
+authors:
+  - family-names: "Bélisle"
+    given-names: "Richard"
+    alias: "Tabarnakus"
+    affiliation: "Chercheur indépendant, Québec, Canada"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - lac Tremblant
+  - touladi
+  - lake trout
+  - éperlan arc-en-ciel
+  - rainbow smelt
+  - restauration d'habitat
+  - dynamique des populations
