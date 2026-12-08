@@ -25,6 +25,7 @@ Détails et limites : [`modele/RESULTATS.md`](modele/RESULTATS.md).
 
 | Dossier | Contenu |
 |---|---|
+| [`paper/`](paper/) | Papier de design et de modélisation (anglais), v0.1 : [`Lac_Tremblant_smelt_lake_trout_v0.1.pdf`](paper/Lac_Tremblant_smelt_lake_trout_v0.1.pdf), source Markdown et script de construction |
 | [`dossier/DOSSIER.md`](dossier/DOSSIER.md) | État des connaissances, avec une grille de preuve (écrit, observation non publiée, hypothèse, modèle) |
 | [`modele/`](modele/) | Structure du modèle, code, résultats et figures |
 | [`donnees_A1/`](donnees_A1/) | Données et recherche documentaire : paramètres (L1), séries (L2), coûts (L3), calendrier réglementaire (L4), littérature (L5), demandes de données (L6), lacunes (L7), catalogue des sources |
@@ -36,8 +37,11 @@ Détails et limites : [`modele/RESULTATS.md`](modele/RESULTATS.md).
 pip install -r requirements.txt
 cd modele
 python a0_modele_seuils.py   # écrit a0_resultats.json et a0_figures_data.json
-python a0_figures.py         # écrit les figures
+python a0_figures.py         # figures en français (figures/)
+python a0_figures.py en      # figures en anglais pour le papier (figures/en/)
 cd .. && python -m pytest -q tests
+# PDF du papier (pandoc + XeLaTeX) :
+cd paper/build && python3 build.py ../PAPER_lac_tremblant_v01.md ../Lac_Tremblant_smelt_lake_trout_v0.1.pdf
 ```
 
 Les résultats publiés (20 000 tirages, graine 20261203) sont reproduits à l'identique par les tests.

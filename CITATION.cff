@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "Si vous utilisez ce travail, citez-le comme suit."
 title: "Lac Tremblant : éperlan arc-en-ciel et touladi — design et modélisation (travail en cours)"
 type: software
-version: "0.1.0"
-date-released: "2026-12-05"
+version: "0.2.0"
+date-released: "2026-12-08"
 authors:
   - family-names: "Bélisle"
     given-names: "Richard"

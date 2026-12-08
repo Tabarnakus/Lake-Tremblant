@@ -28,6 +28,7 @@ import math
 import warnings
 import numpy as np
 from scipy.optimize import brentq, curve_fit
+from scipy.stats import spearmanr
 
 RNG = np.random.default_rng(20261203)
 N = 20000
@@ -131,6 +132,23 @@ def q(vals, probs=(5, 50, 95)):
     return {f"p{p}": float(np.percentile(v, p)) for p in probs} | {"n": int(v.size)}
 
 
+def sensibilite(T, E):
+    """Corrélations de rang (Spearman) entre chaque paramètre tiré et chaque sortie."""
+    out = {"touladi": {}, "eperlan": {}}
+    for sortie in ("lam", "A_star", "N40"):
+        y = np.array([t[sortie] for t in T])
+        ok = ~np.isnan(y)
+        out["touladi"][sortie] = {
+            p: float(spearmanr(np.array([t[p] for t in T])[ok], y[ok])[0]) for p in ("p", "A_obs", "amat", "M")
+        }
+    for sortie in ("s_req", "sl_req_nat"):
+        y = np.array([e[sortie] for e in E])
+        out["eperlan"][sortie] = {
+            p: float(spearmanr(np.array([e[p] for e in E]), y)[0]) for p in ("F", "S", "m2", "se_nat")
+        }
+    return out
+
+
 def main():
     T = touladi_monte_carlo()
     E = eperlan_monte_carlo()
@@ -163,6 +181,7 @@ def main():
             "survie_larvaire_45j_Champlain": (1 - 0.034) ** 45,
             "fraction_adultes_restants_sans_recrutement": survivants,
         },
+        "sensibilite_spearman": sensibilite(T, E),
         "tirages": N,
         "graine": 20261203,
     }
@@ -186,8 +205,11 @@ def main():
             Zc = -math.log(1 - Ac)
             row.append(epr(Z0, 9) / (0.575 * epr(Zc, 9)))
         comp[str(A_obs)] = row
+    eperlan_fig = {k: [float(np.percentile([e[k] for e in E], p)) for p in (5, 50, 95)]
+                   for k in ("sl_req_nat", "sl_req_inc", "s_req")}
     with open("a0_figures_data.json", "w", encoding="utf-8") as fh:
-        json.dump({"years": years.tolist(), "traj": traj, "A_grid": A_grid.tolist(), "compromis": comp},
+        json.dump({"years": years.tolist(), "traj": traj, "A_grid": A_grid.tolist(), "compromis": comp,
+                   "eperlan": eperlan_fig, "champlain_45j": (1 - 0.034) ** 45},
                   fh, ensure_ascii=False)
     print(json.dumps(res, ensure_ascii=False, indent=1))
 

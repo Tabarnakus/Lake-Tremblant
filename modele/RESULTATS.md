@@ -53,6 +53,8 @@ Une baisse de cinq points de mortalité adulte vaut à peu près une hausse de 7
 
 Mesurer la taille (ou l'âge par otolithes) des éperlans trouvés dans les estomacs tranche entre ces cas.
 
+**R8 — Sensibilité (corrélations de rang de Spearman).** Pour le taux de croissance du touladi : âge à maturité ρ = 0,83, mortalité observée −0,44, part d'ensemencés −0,31, mortalité naturelle ≈ 0. L'âge à maturité change la vitesse du déclin, pas sa direction : une maturité plus tardive allonge la génération et étale le même déficit sur plus d'années. La mortalité cible dépend presque seulement de la mortalité observée (ρ = 0,99). Pour l'éperlan, la survie requise dépend surtout de la fécondité (−0,75) et de la survie adulte (−0,59). Figure : `figures/fig3_eperlan_survies_requises.png`.
+
 ## 4. Ce que ça change pour le design
 
 1. Le transfert Ouimet + incubation (`../dossier/DOSSIER.md`, section 8) est justifié par R5–R6, mais **il ne suffit pas pour le touladi si l'excès de mortalité adulte (R3) persiste** : il agit sur la survie des jeunes, levier qui demande +74 %.
