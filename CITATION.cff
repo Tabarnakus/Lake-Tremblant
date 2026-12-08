@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Si vous utilisez ce travail, citez-le comme suit."
-title: "Lac Tremblant : éperlan arc-en-ciel et touladi — design et modélisation (travail en cours)"
+title: "Design and Modelling of a Forage-Fish Recovery for a Stocking-Dependent Lake Trout Population: Rainbow Smelt and Lake Trout in Lac Tremblant, Québec"
 type: software
 version: "0.2.0"
 date-released: "2026-12-08"
@@ -9,6 +9,7 @@ authors:
     given-names: "Richard"
     alias: "Tabarnakus"
     affiliation: "Chercheur indépendant, Québec, Canada"
+doi: "10.5281/zenodo.24989169"
 license:
   - MIT
   - CC-BY-4.0

@@ -1,8 +1,10 @@
 # Lac Tremblant : éperlan arc-en-ciel et touladi
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24989169.svg)](https://doi.org/10.5281/zenodo.24989169)
+
 Design et modélisation pour le rétablissement d'un réseau trophique d'eau froide au lac Tremblant (Laurentides, Québec).
 
-**Statut : travail en cours.** Le dossier et le modèle sont publiés pour être vérifiés et critiqués. Aucune version n'est encore archivée avec un DOI.
+**Statut : travail en cours.** Le papier v0.1, le dossier et le modèle sont publiés pour être vérifiés et critiqués. Archive Zenodo : [doi.org/10.5281/zenodo.24989169](https://doi.org/10.5281/zenodo.24989169).
 
 ## Le problème en bref
 
@@ -61,6 +63,8 @@ Une partie du dossier repose sur des observations non publiées (suivi de frayè
 - Code : [MIT](LICENSE).
 - Textes, figures et données compilées : [CC BY 4.0](LICENSE-CC-BY-4.0.md). Les données tirées de sources publiques restent soumises aux conditions de leurs producteurs (voir `donnees_A1/sources.csv`).
 
-## Auteur
+## Auteur et citation
 
 Richard Bélisle (Tabarnakus), chercheur indépendant, Québec.
+
+Bélisle, R. (2026). *Design and Modelling of a Forage-Fish Recovery for a Stocking-Dependent Lake Trout Population: Rainbow Smelt and Lake Trout in Lac Tremblant, Québec*. Working paper v0.1. Zenodo. https://doi.org/10.5281/zenodo.24989169
