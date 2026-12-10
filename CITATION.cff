@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Si vous utilisez ce travail, citez-le comme suit."
 title: "Design and Modelling of a Forage-Fish Recovery for a Stocking-Dependent Lake Trout Population: Rainbow Smelt and Lake Trout in Lac Tremblant, Québec"
 type: software
-version: "0.2.0"
+version: "0.2.1"
 date-released: "2026-12-08"
 authors:
   - family-names: "Bélisle"

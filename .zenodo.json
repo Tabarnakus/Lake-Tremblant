@@ -11,7 +11,7 @@
   "description": "<p>Working paper v0.1. Design and threshold modelling for the recovery of a cold-water food web in Lac Tremblant (Laurentides, Québec): rainbow smelt as forage fish and a stocking-dependent lake trout population. Includes the paper (PDF and source), an evidence-graded dossier (in French), the threshold model with code and tests, and the compiled literature and data. Code under MIT; text, figures and compiled data under CC BY 4.0.</p>",
   "license": "cc-by-4.0",
   "access_right": "open",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "language": "eng",
   "keywords": [
     "Lac Tremblant",
