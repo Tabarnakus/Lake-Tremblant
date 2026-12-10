@@ -3,7 +3,7 @@
 **Richard Bélisle (Tabarnakus)**
 Independent researcher, Québec, Canada
 
-Working paper, version 0.1 · 8 December 2026 · DOI [10.5281/zenodo.24989169](https://doi.org/10.5281/zenodo.24989169)
+Working paper, version 0.1 · 8 December 2026
 
 
 ## Abstract
@@ -272,7 +272,7 @@ The model is in `modele/a0_modele_seuils.py` (Python 3, NumPy, SciPy) and the fi
 
 ## Code and Data Availability
 
-Code, results, figures, the evidence-graded dossier (in French) and the literature and data compilation are available at <https://github.com/Tabarnakus/Lake-Tremblant> and archived at <https://doi.org/10.5281/zenodo.24989169>. Code is under the MIT licence; text, figures and compiled data are under CC BY 4.0. Data from public sources keep their producers' terms.
+Code, results, figures, the evidence-graded dossier (in French) and the literature and data compilation are available at <https://github.com/Tabarnakus/Lake-Tremblant>. Code is under the MIT licence; text, figures and compiled data are under CC BY 4.0. Data from public sources keep their producers' terms.
 
 ## Author Contributions and Analysis Branches
 
