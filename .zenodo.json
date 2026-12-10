@@ -1,0 +1,32 @@
+{
+  "title": "Design and Modelling of a Forage-Fish Recovery for a Stocking-Dependent Lake Trout Population: Rainbow Smelt and Lake Trout in Lac Tremblant, Québec (working paper v0.1)",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "creators": [
+    {
+      "name": "Bélisle, Richard",
+      "affiliation": "Independent researcher, Québec, Canada"
+    }
+  ],
+  "description": "<p>Working paper v0.1. Design and threshold modelling for the recovery of a cold-water food web in Lac Tremblant (Laurentides, Québec): rainbow smelt as forage fish and a stocking-dependent lake trout population. Includes the paper (PDF and source), an evidence-graded dossier (in French), the threshold model with code and tests, and the compiled literature and data. Code under MIT; text, figures and compiled data under CC BY 4.0.</p>",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "0.2.0",
+  "language": "eng",
+  "keywords": [
+    "Lac Tremblant",
+    "lake trout",
+    "Salvelinus namaycush",
+    "rainbow smelt",
+    "Osmerus mordax",
+    "habitat restoration",
+    "population dynamics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Tabarnakus/Lake-Tremblant",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
